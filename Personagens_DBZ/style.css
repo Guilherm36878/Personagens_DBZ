@@ -1,0 +1,119 @@
+header {
+  background: linear-gradient(135deg, rgb(69, 86, 197), rgb(48, 63, 159));
+  text-align: center;
+  font-size: 20px;
+  padding: 25px;
+  border-radius: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  font-family: "Franklin Gothic Light";
+  margin-bottom: 20px;
+}
+
+.header-logo img {
+  width: clamp(220px, 30vw, 420px);
+  height: auto;
+}
+
+.formUser {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 20px auto;
+  width: 85%;
+  padding: 15px;
+  border-radius: 14px;
+  background: rgba(0,0,0,0.35);
+  backdrop-filter: blur(6px);
+}
+
+.avatar img {
+  width: 100px;
+  height: 200px;
+  object-fit: contain;
+  transition: transform 0.25s ease;
+}
+
+.avatar img:hover {
+  transform: scale(1.15);
+}
+
+.allUsers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+  padding: 20px;
+}
+
+.user {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 16px;
+  color: white;
+
+  background-image: url("fundo.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  box-shadow: 0 12px 28px rgba(0,0,0,0.45);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+ position: relative;
+  overflow: hidden;
+}
+
+.user::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45); /* controla a escuridão */
+  z-index: 0;
+}
+
+.user > * {
+  position: relative;
+  z-index: 1;
+}
+
+.user:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.6);
+}
+
+
+body {
+  background-color: rgb(24, 24, 24);
+  color: white;
+  text-align: left;
+  font-size: 20px;
+  padding: 20px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  background-image: url(https://wallpapers.com/images/hd/anime-sky-background-qmu82ad2wmhbtsfd.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+footer{
+  background: linear-gradient(135deg, rgb(69, 86, 197), rgb(48, 63, 159));
+  border-radius: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: auto;
+}
+.music-player{
+  text-align: center;
+  margin: 20px;
+}
+
+.music-player button{
+  padding: 8px 15px;
+  margin: 5px;
+  cursor: pointer;
+}
